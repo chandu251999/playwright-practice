@@ -1,0 +1,32 @@
+{
+  "name": "playwrightautomation",
+  "version": "1.0.0",
+  "description": "if you want to run any scripts then use npm run scriptName",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test tests/WebApiPart1.spec.js --headed",
+    "webTests": "npx playwright test tests --grep \"@Web\"",
+    "apiTests": "npx playwright test tests --grep \"@API\"",
+    "chromeWindow": "npx playwright test tests/E2EPage.spec.js --config playwright.config1.js --project=chrome",
+    "safariWindow": "npx playwright test tests/E2EPage.spec.js --config playwright.config1.js --project=safari",
+    "twoScenarioParallel": "npx cucumber-js features/GridApp.feature --parallel 2 --exit",
+    "regressionTag": "npx cucumber-js --tags '@Regression' --exit",
+    "runFeature": "npx cucumber-js features/Ecommerce.feature --exit",
+    "runCucumber": "npx cucumber-js",
+    "cucumberReport": " npx cucumber-js features/GridApp.feature --parallel 2 --exit --format html:cucumber-report.html",
+    "retry": "npx cucumber-js --tags '@Regression' --retry 1 --exit --format html:cucumber-report.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.6.0",
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.7",
+    "allure-playwright": "^3.4.5"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}

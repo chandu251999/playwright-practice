@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","43559","@Web Goback and forward","","2026-02-12","passed","2026-02-12","","MoreValidations.spec.js","",""
+"","23608","@Web Browser Context","","2026-02-12","passed","2026-02-12","","UIBasicsTest.spec.js","",""
